@@ -28,7 +28,6 @@ The following options can be used:
 --help           Show command line options.
 -t               Start in test mode
 -k               Kill tmux server in test mode
--b               Start the bridge server - to receive commands from the cli  [default: false]
 -w               Workspace directory
 --port           Port
 --debug          Turn debugging on
@@ -38,6 +37,8 @@ The following options can be used:
 --auth           Basic Auth username:password
 --collab         Whether to enable collab.
 --no-cache       Don't use the cached version of CSS
+--inProcessLocalFs  run localfs in same node process for debugging 
+--useBrowserCache   use caches api for faster reloads (works only with https and localhost)
 ```
 
 Now visit http://localhost:8181/ide.html to load Cloud9.
